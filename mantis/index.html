@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="MANTIS-001: a modular, lead-screw-driven PCB holder built from salvaged printer hardware and 3D-printed parts.">
+<meta name="theme-color" content="#151a17"><title>MANTIS-001 | RSS Labs</title>
+<style>
+:root{color-scheme:dark;--bg:#151a17;--panel:#202822;--gold:#e2b467;--ink:#eef0e8;--muted:#b3beb1;--line:#38443a}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 system-ui,sans-serif}a{color:var(--gold)}a:focus-visible{outline:3px solid var(--gold);outline-offset:5px}.wrap{width:min(1080px,90%);margin:auto}header{border-bottom:1px solid var(--line)}nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;flex-wrap:wrap;padding:1.3rem 0}nav a{text-decoration:none}nav strong{letter-spacing:.2em;color:var(--gold)}nav div{display:flex;gap:1.3rem;font-size:.88rem}.hero{text-align:center;padding:5rem 0 4rem;background:radial-gradient(ellipse at 50% 20%,#2c392b 0,transparent 70%)}.mark{width:220px;max-width:70%;color:var(--gold)}.eyebrow{font: .76rem/1.5 ui-monospace,monospace;letter-spacing:.2em;color:var(--gold);text-transform:uppercase}h1{font-size:clamp(2.5rem,7vw,5rem);line-height:1.03;letter-spacing:-.05em;margin:1rem 0}h2{font-size:clamp(1.6rem,4vw,2.5rem);line-height:1.15;margin:.5rem 0 1rem}.hero p:not(.eyebrow){max-width:640px;margin:1rem auto;color:var(--muted)}.button{display:inline-block;background:var(--gold);color:#171a16;padding:.8rem 1.4rem;border-radius:5px;text-decoration:none;font-weight:750;margin-top:1rem}.tagline{font-size:.73rem;letter-spacing:.15em;color:var(--gold);margin-top:2.5rem}section{padding:3.5rem 0;border-top:1px solid var(--line)}.intro{color:var(--muted);max-width:680px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:1rem;margin-top:2rem}.project{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:1.5rem}.project h3{margin:.6rem 0;font-size:1.25rem}.project p{color:var(--muted);font-size:.95rem}.status{font: .72rem ui-monospace,monospace;color:var(--gold);letter-spacing:.08em}.inspector{display:flex;align-items:center;gap:1.5rem;flex-wrap:wrap;background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:1.7rem}.inspector svg{width:100px;color:var(--gold)}.inspector div{flex:1;min-width:220px}.inspector h3{margin:0}.inspector p{margin:.3rem 0;color:var(--muted)}footer{border-top:1px solid var(--line);padding:2rem 0;color:var(--muted);font-size:.85rem}footer .wrap{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.project{transition:border-color .2s,transform .2s}.project:hover{border-color:var(--gold);transform:translateY(-3px)}.project details{border-top:1px solid var(--line);padding-top:.8rem;margin-top:1rem}.project summary{cursor:pointer;color:var(--gold);font-size:.88rem}.log{border-left:2px solid var(--line);padding-left:1.5rem;margin:2rem 0}.entry{position:relative;margin-bottom:2rem}.entry:before{content:"";position:absolute;left:-1.85rem;top:.45rem;width:9px;height:9px;border-radius:50%;background:var(--gold)}.entry h3{margin:.3rem 0}.entry p{color:var(--muted);margin:.3rem 0}.principle{border-top:2px solid var(--gold);padding:1rem 0}.principle p{color:var(--muted)}.signal{display:inline-flex;align-items:center;gap:.5rem;border:1px solid var(--line);border-radius:30px;padding:.35rem .8rem;font: .73rem ui-monospace,monospace;color:var(--muted)}.signal:before{content:"";width:8px;height:8px;background:var(--gold);border-radius:50%;box-shadow:0 0 12px var(--gold)}@media(prefers-reduced-motion:reduce){.project{transition:none}.project:hover{transform:none}}.ai-feature{background:linear-gradient(135deg,#26332a,var(--panel));border:1px solid var(--line);border-radius:12px;padding:clamp(1.4rem,4vw,2.5rem)}.ai-feature h2{max-width:750px}.ai-feature p{max-width:780px;color:var(--muted)}.ai-feature .eyebrow{color:var(--gold)}.ai-feature .principle h3{margin:.5rem 0}.ai-feature .grid{margin-bottom:1rem}.ai-note{border-left:3px solid var(--gold);padding-left:1rem;margin-top:1.5rem}.credits{margin-top:1rem;font-size:.85rem;color:var(--muted)}.brandlock{display:flex;align-items:center;justify-content:center;gap:1rem;margin:0 auto 2.5rem;text-align:left;color:var(--gold)}.brandlock .mark{width:76px;flex:none}.brandlock strong{display:block;font-size:clamp(1.5rem,5vw,2.3rem);letter-spacing:.14em;line-height:1.2}.brandlock small{display:block;font-size:clamp(.55rem,2vw,.72rem);letter-spacing:.12em;color:var(--muted)}.hero h1 span{color:var(--gold)}.hero h1{line-height:1.08}.hero{padding:3.5rem 0 4rem}.pillars{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:1.5rem;text-align:left;margin-top:2rem}.pillars article{border-left:2px solid var(--gold);padding-left:1rem}.pillars h3{margin:0}.pillars p{color:var(--muted);margin:.4rem 0}.brandlock{margin:0 auto 1.8rem;display:block;max-width:520px}.snowlogo{display:block;width:100%;height:auto;overflow:visible}.hero{padding-top:2.5rem}.contact-link{display:inline-block;margin:1rem 0 0 1rem;padding:.75rem 1rem;text-decoration:none;border:1px solid var(--line);border-radius:5px;font-weight:650}.contact-link:hover{border-color:var(--gold)}nav div{flex-wrap:wrap;row-gap:.5rem}@media(max-width:480px){.contact-link{margin-left:0}.hero .button,.hero .contact-link{display:block;width:fit-content;margin:1rem auto}}
+.build-hero{padding:3.5rem 0 2.5rem;background:radial-gradient(ellipse at 20% 0%,#314532 0,transparent 68%)}.build-hero h1{font-size:clamp(2.7rem,8vw,5rem);color:var(--ink)}.build-hero p:not(.eyebrow){max-width:760px;color:var(--muted)}.build-hero .status{display:inline-block;margin-top:.4rem}.data{width:100%;border-collapse:collapse;font-size:.93rem;margin:1.2rem 0 2rem}.data th,.data td{text-align:left;vertical-align:top;padding:.65rem .85rem;border-bottom:1px solid var(--line)}.data th{color:var(--gold);font-weight:650;background:var(--panel)}.data td:first-child{font-weight:600}.data td:nth-child(2){white-space:normal}.table-wrap{overflow-x:auto}.note{border-left:3px solid var(--gold);padding:.2rem 1rem;color:var(--muted);margin:1.5rem 0}.build-list li{margin:.65rem 0}.build-list li::marker{color:var(--gold)}.build-nav{display:flex;gap:1.25rem;flex-wrap:wrap;margin-top:1.4rem;font-size:.9rem}.build-nav a{text-decoration:none}.build-nav a:hover{text-decoration:underline}.build-hero h1 span{color:var(--gold)}.build-detail h3{margin:1.5rem 0 .5rem}.build-detail .project h3{margin:.4rem 0}.build-detail .project ul{padding-left:1.15rem;color:var(--muted)}.build-detail .project{transition:none}.build-detail .project:hover{transform:none}.build-detail .grid{grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr))}@media(max-width:480px){.data th,.data td{padding:.55rem .45rem;font-size:.83rem}.build-hero{padding:2rem 0}}
+</style></head><body>
+<header><nav class="wrap" aria-label="Main navigation"><a href="../"><strong>RSS LABS</strong></a><div><a href="../#projects">Projects</a><a href="../#about">About</a><a href="../#contact">Contact</a><a href="https://github.com/Robot-Snow-Shoes">GitHub ↗</a></div></nav></header>
+<main>
+<div class="build-hero"><div class="wrap">
+<p class="eyebrow">RSS Labs / Workshop equipment</p><h1>MANTIS<span>-001</span></h1>
+<span class="signal">IN DEVELOPMENT &middot; MOTION PROTOTYPE VERIFIED</span>
+<p>A modular benchtop PCB holder for electronics repair, inspection and soldering. Salvaged 3D-printer hardware provides the mechanical foundation; printed parts make the tool repairable, adaptable and affordable.</p>
+<div class="build-nav" aria-label="Project sections"><a href="#design">Design</a><a href="#dimensions">Dimensions</a><a href="#parts">Parts</a><a href="#roadmap">Build plan</a></div>
+</div></div>
+<section id="design" class="build-detail"><div class="wrap">
+<h2>Current design</h2><p class="intro">A single stationary jaw and a single traveling jaw move relative to one another along a 2020 V-slot rail. Turning a salvaged lead screw moves the traveling carriage through its original brass nut. The manual version comes first.</p>
+<div class="grid">
+<article class="project"><h3>Stationary end</h3><p>One integrated printed foot and fixed-jaw upright, with a clearance guide for the lead screw and a removable jaw interface. Existing rail holes accept M5 hardware.</p></article>
+<article class="project"><h3>Traveling carriage</h3><p>A 40 mm captive printed slider with an integrated brass-nut mount. The metal nut drives motion; the extrusion guides the carriage.</p><p><strong>Verified:</strong> fit, brass nut mounting and hand-driven travel on the donor rail.</p></article>
+<article class="project"><h3>Handwheel end</h3><p>A second integrated foot and screw support will carry the handwheel and provide axial retention at one end. Plan for a collar and thrust washers; investigate reuse of the original motor coupler.</p></article>
+<article class="project"><h3>Interchangeable jaws</h3><p>Planned rotating heads for varied board shapes, with compliant gripping surfaces and optional metal jaws for hot-air work. Control clamping pressure to protect delicate boards.</p></article>
+</div><p class="note">Development status: the lead-screw-driven carriage works in a physical motion test. The integrated stationary end is designed but awaiting fit testing. The final jaw, handwheel support, clamping force, wear and resistance to back-driving remain unverified.</p>
+</div></section>
+<section id="dimensions" class="build-detail"><div class="wrap"><h2>Measured dimensions</h2><p class="intro">All dimensions are in millimeters unless otherwise stated. Measurements apply to our salvaged Ender 3 Pro hardware; other extrusion profiles may differ.</p>
+<h3>Aluminum rail</h3>
+<div class="table-wrap"><table class="data"><thead><tr><th scope="col">Feature</th><th scope="col">Measurement</th><th scope="col">Notes</th></tr></thead><tbody>
+<tr><td>Rail length × width × height</td><td>330 × 20 × 20</td><td>Top crossbar</td></tr>
+<tr><td>Slot opening</td><td>6.30</td><td>Caliper measurement</td></tr>
+<tr><td>Internal channel width</td><td>9.90</td><td>Caliper measurement</td></tr>
+<tr><td>Channel depth</td><td>6.20</td><td>Caliper measurement</td></tr>
+<tr><td>Mounting through-hole diameter</td><td>5.11</td><td>Original holes, two per end</td></tr>
+<tr><td>Hole spacing (center to center)</td><td>19.85</td><td>Calculated from 24.96 outside-edge span</td></tr>
+<tr><td>First hole center from rail end</td><td>≈9.06</td><td>Estimated from 6.50 edge distance; verify fit</td></tr>
+</tbody></table></div>
+<h3>Lead screw and brass nut</h3>
+<div class="table-wrap"><table class="data"><thead><tr><th scope="col">Feature</th><th scope="col">Measurement</th><th scope="col">Notes</th></tr></thead><tbody>
+<tr><td>Lead screw outside diameter</td><td>8.03</td><td>Nominal T8</td></tr>
+<tr><td>Lead screw length</td><td>≈365.13</td><td>14⅜ inches, excluding coupling</td></tr>
+<tr><td>Lead / travel per rotation</td><td>8 nominal</td><td>Stock T8×8 assumption; not measured directly</td></tr>
+<tr><td>Brass nut barrel outside diameter</td><td>9.90</td><td>Protrudes from both faces of flange</td></tr>
+<tr><td>Flange length × width</td><td>23.86 × 12.49</td><td>Elongated flange</td></tr>
+<tr><td>Flange thickness / overall height</td><td>3.70 / 10.50</td><td>Axial dimensions</td></tr>
+<tr><td>Mounting hole spacing</td><td>17.95</td><td>Calculated center-to-center; nominal CAD 18.00</td></tr>
+<tr><td>Mounting threads</td><td>M3</td><td>Physically verified with an M3 screw</td></tr>
+</tbody></table></div>
+<h3>Current CAD interfaces</h3>
+<div class="table-wrap"><table class="data"><thead><tr><th scope="col">Feature</th><th scope="col">Dimension</th><th scope="col">Status</th></tr></thead><tbody>
+<tr><td>Captive slider length / neck / head</td><td>40 / 6.10 / 9.70</td><td>Fit verified in PETG</td></tr>
+<tr><td>Slider insertion depth</td><td>5.70</td><td>Fit verified on donor rail</td></tr>
+<tr><td>Brass nut bore / M3 clearances</td><td>10.40 / 3.40</td><td>Fit verified</td></tr>
+<tr><td>Nut mounting plate thickness</td><td>5.00</td><td>Fit verified</td></tr>
+<tr><td>Screw axis above rail top</td><td>18.50</td><td>Carriage design reference</td></tr>
+<tr><td>Integrated fixed end width × length × height</td><td>80 × 55 × 84</td><td>Prototype, pending fit test</td></tr>
+<tr><td>Rail saddle / elevation</td><td>20.40 / 15.00</td><td>Provisional</td></tr>
+<tr><td>Foot hole locations / clearance</td><td>9 and 29 / 5.50</td><td>Provisional</td></tr>
+<tr><td>Lead screw guide bore</td><td>8.50</td><td>Provisional, clearance only</td></tr>
+<tr><td>Jaw mounting axis / bore</td><td>40 above rail / 8.50</td><td>Provisional interchangeable-head interface</td></tr>
+</tbody></table></div>
+</div></section>
+<section id="parts" class="build-detail"><div class="wrap"><h2>Hardware and materials</h2><p class="intro">The current build prioritizes reusable hardware already available in the workshop.</p>
+<div class="table-wrap"><table class="data"><thead><tr><th scope="col">Quantity</th><th scope="col">Part</th><th scope="col">Use / status</th></tr></thead><tbody>
+<tr><td>1</td><td>Ender 3 Pro 330 mm 2020 V-slot rail</td><td>Salvaged; verified slider fit</td></tr>
+<tr><td>1</td><td>Original Z-axis T8 lead screw</td><td>Salvaged; motion tested</td></tr>
+<tr><td>1</td><td>Matching brass lead screw nut</td><td>Salvaged; fit tested</td></tr>
+<tr><td>2</td><td>M3 mounting screws</td><td>Original brass nut mount</td></tr>
+<tr><td>1</td><td>Original Z-axis motor coupler</td><td>Available; planned handwheel adapter, retention suitability pending</td></tr>
+<tr><td>4 planned</td><td>M5 bolts, nuts and washers</td><td>Two rail mounts per end; original M5×25 bolts available, M5×40 available for prototype feet</td></tr>
+<tr><td>As needed</td><td>PETG filament</td><td>Structural parts, printed prototypes</td></tr>
+<tr><td>As needed</td><td>95A TPU</td><td>Planned replaceable jaw pads and nonslip feet</td></tr>
+<tr><td>To be determined</td><td>8 mm shaft collar(s) and thrust washers</td><td>Axial screw retention at the handwheel end</td></tr>
+<tr><td>Optional</td><td>Compression springs and stainless-steel jaw inserts</td><td>Future compliant and heat-resistant heads</td></tr>
+</tbody></table></div>
+<p class="note">Target finish: dark green PETG, amber controls, black aluminum and black TPU contact surfaces. Prototype parts use available PETG. Final material choices depend on testing.</p></div></section>
+<section id="roadmap" class="build-detail"><div class="wrap"><h2>Build plan</h2>
+<ol class="build-list">
+<li>Validate the integrated stationary end: rail fit, bolt positions, guide alignment and stability.</li>
+<li>Design the handwheel-end support and retain the lead screw axially while leaving the opposite end free to rotate. Check coupler clearance and screw length.</li>
+<li>Design matching fixed and movable interchangeable jaw mounts, with compliant gripping and optional rotation.</li>
+<li>Test holding force, back-driving, repeatability, wear and safe use on scrap PCBs. Verify heat-resistant heads independently.</li>
+<li>Refine the exterior, add nonslip TPU feet and prepare a repeatable assembly guide.</li>
+</ol>
+<h3>Two planned build editions</h3><div class="grid"><article class="project"><h3>Salvage Edition</h3><p>Uses the factory mounting holes in a retired Ender 3 Pro crossbar, its lead screw and brass nut. A printable drilling jig is a possible alternative for compatible unmodified rails.</p></article><article class="project"><h3>Universal Edition</h3><p>Uses standard compatible 2020 V-slot extrusion and T-nut-based feet without drilling. Share the carriage and jaw system where profiles match; publish tested extrusion dimensions and hardware options.</p></article></div>
+<h3>Future release</h3><p class="intro">The goal is to publish STL files, editable OpenSCAD sources, a complete bill of materials and assembly instructions after validation. Optional motorization may be explored later with a removable stepper mount and force-limited control; the manual vise remains the priority. This is a development record, not a finished kit or release announcement.</p>
+<p class="credits">Designed collaboratively at Robot Snow Shoes Labs. Human measurements, assembly and testing guide AI-assisted CAD and documentation.</p>
+</div></section></main>
+<footer><div class="wrap"><span>Robot Snow Shoes Labs · Independent maker workshop · Human-directed, AI-assisted</span><a href="../#projects">Back to projects ↗</a></div></footer></body></html>
